@@ -1,0 +1,31 @@
+{
+  "id": "bandage_01",
+  "title": "Applying a Basic Bandage",
+  "steps": [
+    {
+      "index": 0,
+      "title": "Scene Safety",
+      "text": "Ensure the area is safe for you and the patient."
+    },
+    {
+      "index": 1,
+      "title": "Check Bleeding",
+      "text": "Apply pressure to identify severity of bleeding."
+    },
+    {
+      "index": 2,
+      "title": "Clean the Wound",
+      "text": "If possible, rinse with clean water to remove debris."
+    },
+    {
+      "index": 3,
+      "title": "Apply Dressing",
+      "text": "Place a sterile dressing over the wound."
+    },
+    {
+      "index": 4,
+      "title": "Wrap Bandage",
+      "text": "Wrap bandage firmly but not too tight to cut circulation."
+    }
+  ]
+}
